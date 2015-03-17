@@ -1,20 +1,19 @@
 ngWidgets is a collection of reusable UI widgets for AngularJS developers. It comes with a Javascript and a CSS stylesheet you'll have to load in your application:
 
-
 ```html
 <html ng-app="myApp">
     <head>
-        <!-- load the ngWidgets CSS stylesheet -->
+        <!-- link to fontawesome.css -->
         <link rel="stylesheet" href="ngWidgets.min.css" />
     </head>
     <body>
-        <!-- load the ngWidgets Javascript (AFTER AngularJS) -->
+        <!-- load angular.js -->
         <script src="ngWidgets.min.js"></script>
     </body>
 </html>
 ```
 
-It provides the following widgets
+It depends on [FontAwesome](http://fortawesome.github.io/Font-Awesome/) and [AngularJS](https://angularjs.org/) and provides the following widgets:
 
 * ngwTable
 * ngwTree
